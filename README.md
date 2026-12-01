@@ -33,7 +33,7 @@
 
 <br/>
 
-## ⚡ About & Projects ☎️
+## ⚡ About ☎️
 
 </div>
 
