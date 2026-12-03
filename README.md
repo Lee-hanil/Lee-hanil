@@ -10,7 +10,7 @@ AI·빅데이터 전공 · ADsP, SQLD · 2026 블록체인 누리단 · 코딩·
 | 프로젝트 | 내용 | 스택 |
 | --- | --- | --- |
 | [LogTrip](https://github.com/Lee-hanil/logtrip) | **개인 프로젝트**. 여행 스티커북 웹앱. 명소 체크인 사진 인증 → 발자국 적립 → 제휴 가게 쿠폰(ERC-1155) 교환. 하루치 도장을 머클 루트로 묶어 온체인에 고정 | Next.js · Express · PostgreSQL · Solidity · Base Sepolia |
-| [Trailcred](https://github.com/Lee-hanil/TrailCred) | **KU 캠퍼스타운 AI 글로벌 해커톤 IR 우수상 (2026.11)**. 인도네시아 오토바이 기사의 정산 화면으로 수입 명세서와 신용도를 만드는 시연용 MVP. 5인 팀에서 앱 개발 담당: 신용도 엔진, 더미 데이터 생성·검증, 기사 앱 전 화면, 시연 조작판 (PR 61개, 커밋 150개 중 147개) · [데모](https://ride-pass.vercel.app/?demo=1) | Next.js · TypeScript |
+| [Trailcred](https://github.com/Lee-hanil/TrailCred) | **KU 캠퍼스타운 AI 글로벌 해커톤 IR 우수상 (2026.11)**. 인도네시아 오토바이 기사의 정산 화면으로 수입 명세서와 신용도를 만드는 시연용 MVP. 5인 팀에서 앱 개발 담당: 신용도 엔진, 더미 데이터 생성·검증, 기사 앱 전 화면, 시연 조작판 (PR 61개, 커밋 150개 중 147개) · [데모](https://trailcred.vercel.app/home) | Next.js · TypeScript |
 | [eth-fraud-detection](https://github.com/Lee-hanil/eth-fraud-detection) | 이더리움 사기 지갑 분류. 행 순서·토큰 이름·중복 행 등 데이터 누수를 찾아 막은 뒤 5개 모델 비교 (랜덤포레스트 F1 0.898, AUC 0.986) | R |
 
 ### Tech Stack
