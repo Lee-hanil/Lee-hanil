@@ -1,4 +1,4 @@
-## 이한일 (Lee Hanil)
+## 이진우 (Lee Jinwoo)
 
 블록체인과 데이터 분석으로 실제로 돌아가는 서비스를 만듭니다.  
 *Building working services with blockchain and data analysis — focused on Web3 and fintech.*
